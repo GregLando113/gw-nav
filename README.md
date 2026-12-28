@@ -1,6 +1,6 @@
 # Guild Wars Navigator
 
-> **Transparency statement:** This program was built by **Claude**, an AI model made by Anthropic, working in Claude Code. The project's maintainer set the requirements, directed the work, reviewed the results and tested them in the game. Claude wrote the code, the reverse-engineering notes in `docs/` and this README. Most commits carry a `Co-Authored-By: Claude` trailer.
+> **Transparency statement:** This program's meat and potatoes were built using AI. I set the requirements, directed the work, reviewed the results and tested them in the game.
 
 Guild Wars Navigator (`gw-nav`) is a Rust toolkit and visualizer for Guild Wars pathing maps. It downloads map files on demand from the Guild Wars fileserver and generates the client's navigation mesh from them, byte for byte as the game does. It shows that mesh over a top-down render of the map, and adds tools for waypointing and pathfinding. It runs as a desktop app and in the browser.
 
